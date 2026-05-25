@@ -1,0 +1,6 @@
+{
+  "name": "TB Neumática",
+  "description": "Especialistas en Soluciones Neumáticas y Maquinaria Industrial. Más de 40 años de experiencia en equipos, servicio técnico y consultoría para sistemas de aire comprimido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
